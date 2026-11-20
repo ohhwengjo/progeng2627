@@ -17,7 +17,7 @@ int main() {
     infile.close();
 
     std::ofstream outfile(outputName);
-    if (!outfile) { std::cerr << "error opening output file\n"; return 1; }
+    if (!outfile) { std::out << "error opening output file" << std::endl; return 1; }
     for (std::vector<int>::reverse_iterator it = values.rbegin(); it != values.rend(); ++it)
-        outfile << *it << '\n';
+        outfile << *it << std::endl;
 }
